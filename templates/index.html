@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Educational Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Smart Educational Chatbot</h2>
+
+<!-- CHATBOT SECTION -->
+<div class="box">
+    <h3>Chat with FLAN-T5</h3>
+
+    <input type="text" id="userInput" placeholder="Ask your question here...">
+    <button onclick="sendMessage()">Send</button>
+    <button onclick="startVoice()">🎤 Speak</button>
+
+    <p><strong>Bot Response:</strong></p>
+    <p id="chatResponse"></p>
+</div>
+
+<hr>
+
+<!-- PDF UPLOAD SECTION -->
+<div class="box">
+    <h3>Upload PDF to Generate Q&A</h3>
+    <input type="file" id="pdfFile" accept=".pdf">
+    <button onclick="uploadPDF()">Upload & Generate PDF</button>
+
+    <p id="pdfStatus"></p>
+</div>
+
+<!-- PDF DOWNLOAD SECTION -->
+<div class="box">
+    <h3>Download Generated PDF</h3>
+    <a id="downloadLink" style="display:none;">
+        <button>⬇️ Download PDF</button>
+    </a>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
