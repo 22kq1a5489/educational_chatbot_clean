@@ -1,0 +1,21 @@
+# Ignore trained model
+flan_t5_educational_model/
+
+# Ignore generated PDFs
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+.env
+
+# ML / large files
+*.zip
+*.bin
+*.pkl
+*.h5
+*.safetensors
+*.pt
